@@ -8,6 +8,7 @@ import os
 # Greg from HR beat a stock pun name; the Rudolph workplace
 # complaint gives the second half its closer, and heated
 # hooves keep him a reindeer, not just an office joke.
+# The name comes first so the line names him immediately.
 TEXT = (
     "Greg from HR: refuses to fly without union overtime, "
     "heated hooves, and a written apology from Rudolph for "
