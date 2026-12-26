@@ -1,12 +1,17 @@
 """Santa's Backup Reindeer: The One-Line Naming Contest.
 
 One line, at most 160 characters, written to entry.txt.
-Drafted for this contest, then reviewed and rewritten with a second
-model's feedback before this final version was kept.
+The name is the joke, and it lands in one breath.
 """
 import os
 
-TEXT = 'Greg from HR: refuses to fly without union overtime, heated hooves, and a written apology from Rudolph for "creating a hostile airspace."'
+# Greg from HR beat a stock pun name; the Rudolph workplace
+# complaint gives the second half its closer.
+TEXT = (
+    "Greg from HR: refuses to fly without union overtime, "
+    "heated hooves, and a written apology from Rudolph for "
+    "\"creating a hostile airspace.\""
+)
 
 
 def main():
